@@ -1,8 +1,15 @@
 import React from 'react'
-
+import './assets/css/style.css'
+import Header from './Components/Header'
+import Main from './Components/Main'
+import Footer from './Components/Footer'
 const App = () => {
   return (
-    <div>App</div>
+    <>
+    <Header/>
+    <Main/>
+    <Footer/>
+    </>
   )
 }
 
